@@ -1,0 +1,154 @@
+/* =====================
+   GLOBAL
+===================== */
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    margin:0;
+    background:#f4f6f9;
+}
+
+/* =====================
+   NAVBAR
+===================== */
+.navbar{
+    background:#1e3a8a;
+    padding:15px 30px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.navbar h2{
+    color:white;
+    margin:0;
+}
+
+.nav-links a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+    font-weight:bold;
+}
+
+.nav-links a:hover{
+    color:#ffd700;
+}
+
+/* =====================
+   CONTAINER
+===================== */
+.container{
+    width:90%;
+    margin:auto;
+    margin-top:30px;
+}
+
+/* =====================
+   DASHBOARD CARDS
+===================== */
+.card{
+    background:white;
+    padding:25px;
+    margin:15px;
+    border-radius:12px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+    display:inline-block;
+    width:250px;
+    text-align:center;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+.card a{
+    text-decoration:none;
+    color:white;
+    background:#2563eb;
+    padding:10px 15px;
+    border-radius:6px;
+    display:inline-block;
+    margin-top:10px;
+}
+
+.card a:hover{
+    background:#1e40af;
+}
+
+/* =====================
+   PAGE HEADER
+===================== */
+.page-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:20px;
+}
+
+/* =====================
+   TABLE CONTAINER
+===================== */
+.table-container{
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 2px 8px rgba(0,0,0,0.1);
+}
+
+/* =====================
+   TABLE DESIGN
+===================== */
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+th{
+    background:#1e3a8a;
+    color:white;
+    padding:12px;
+    text-align:center;
+}
+
+td{
+    padding:10px;
+    text-align:center;
+    border-bottom:1px solid #ddd;
+}
+
+tr:nth-child(even){
+    background:#f2f2f2;
+}
+
+tr:hover{
+    background:#e0e7ff;
+}
+
+/* =====================
+   BUTTONS
+===================== */
+.btn{
+    padding:7px 12px;
+    border-radius:5px;
+    color:white;
+    text-decoration:none;
+    font-size:14px;
+    margin:2px;
+}
+
+.add{
+    background:#16a34a;
+}
+
+.edit{
+    background:#f59e0b;
+}
+
+.delete{
+    background:#dc2626;
+}
+
+.btn:hover{
+    opacity:0.85;
+}
